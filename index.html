@@ -344,7 +344,6 @@ footer{background:var(--ink);color:#C9DED2;padding-block:1.5rem 2rem;font-size:.
       <ul class="direct">
         <li><a href="mailto:eajithkumar10@gmail.com">eajithkumar10@gmail.com</a></li>
         <li><a href="tel:+917093779170">+91 70937 79170</a></li>
-        <li><a href="https://www.linkedin.com/in/ajith-kumar-8784b81a4" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://github.com/ajithkumar-devops" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </div>
@@ -360,6 +359,7 @@ footer{background:var(--ink);color:#C9DED2;padding-block:1.5rem 2rem;font-size:.
   // Hero chart: values run from 0 (healthy) to 1 (everything is failing).
   const canvas = document.getElementById('trace'), ctx = canvas.getContext('2d');
   const button = document.getElementById('break'), log = document.getElementById('log');
+
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const N = 360, RATE = N / 9, INK = '#0F332B', ALARM = '#C5301C';
   const calm = () => .05 + Math.random() * .012;
