@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajith Kumar | Freelance AWS, DevOps and web development</title>
+<meta name="description" content="Freelance AWS and DevOps engineer for startups. Lower cloud bills, safer releases, monitoring that catches problems first, and web apps built end to end.">
+<meta name="theme-color" content="#E6F0E9">
+<link rel="canonical" href="https://ajithkumarportfolio-weld.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ajith Kumar makes infrastructure boring">
+<meta property="og:description" content="AWS, CI/CD, monitoring and end-to-end web development for startups and small software teams.">
+<meta property="og:url" content="https://ajithkumarportfolio-weld.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F332B'/%3E%3Cpath d='M4 17h5l3-9 5 16 3-7h8' fill='none' stroke='%23E6F0E9' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#E6F0E9; --sheet:#F6FAF7; --grid:#BFD6C7; --ink:#0F332B;
+  --soft:#416056; --alarm:#C5301C; --mint:#9FD8B8;
+  --gutter:clamp(1.25rem,5vw,5rem); --max:76rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--alarm);outline-offset:3px;border-radius:3px}
+.wrap{max-width:calc(var(--max) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;left:-999px;top:.5rem;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:20}
+.skip:focus{left:.5rem}
+h1,h2{font-stretch:122%;font-weight:750;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(2.5rem,7.6vw,6.5rem)}
+h2{font-size:clamp(1.9rem,4.2vw,3.4rem)}
+h3{font-size:1.35rem;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.lede{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.5;max-width:36em;color:var(--soft)}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--grid)}
+.top .wrap{display:flex;align-items:center;gap:2rem;min-height:4rem}
+.name{font-weight:750;font-stretch:112%;text-decoration:none;margin-right:auto;font-size:1.1rem}
+.top nav{display:flex;gap:1.75rem}
+.top nav a{text-decoration:none;font-weight:500}
+.top nav a:hover{text-decoration:underline}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.6rem 1.35rem;border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font:650 1rem/1.2 Archivo,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#1C5245;border-color:#1C5245}
+
+/* hero */
+.hero{padding-top:clamp(3rem,7vw,6rem)}
+.hero .lede{margin-top:1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.recorder{margin-top:clamp(2.5rem,5vw,4rem);background-color:var(--sheet);border-block:1px solid var(--grid);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+.recorder canvas{display:block;width:100%;height:clamp(13rem,30vw,19rem)}
+.console{display:grid;grid-template-columns:auto 1fr;gap:1rem 2rem;align-items:center;padding-block:1.25rem}
+.btn.alarm{background:var(--alarm);border-color:var(--alarm)}
+.btn.alarm:hover{background:#9F2413;border-color:#9F2413}
+.btn[disabled]{opacity:.55;cursor:default}
+.console p{min-height:3.2em;display:flex;align-items:center;max-width:44em}
+
+section{padding-block:clamp(4.5rem,9vw,8rem)}
+section>.wrap>.lede{margin-top:1.25rem}
+
+/* services */
+.services{margin-top:clamp(2.5rem,5vw,4rem)}
+.service{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.25rem clamp(2rem,6vw,6rem);padding-block:2.5rem;border-top:2px solid var(--ink)}
+.service .pain{font-size:clamp(1.4rem,2.5vw,2.1rem);font-weight:650;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.service p{margin-top:.6rem;color:var(--soft);max-width:38em}
+.service ul{margin-top:1.1rem;display:grid;gap:.45rem}
+.service li{padding-left:1.6rem;position:relative}
+.service li::before{content:"";position:absolute;left:0;top:.72em;width:.95rem;height:2px;background:var(--ink)}
+
+/* work */
+.work{background:var(--sheet)}
+.savings{margin-top:3rem;display:grid;gap:1rem}
+.saving{display:grid;grid-template-columns:16rem 1fr;gap:1.5rem;align-items:center}
+.bar{display:flex;align-items:center;gap:.9rem;font-weight:750;font-size:1.3rem;font-stretch:112%;white-space:nowrap}
+.bar i{display:block;height:2.75rem;background:var(--ink);width:calc((100% - 6rem)*var(--v))}
+.note{margin-top:1.25rem;font-size:.95rem;color:var(--soft)}
+.more{margin-top:clamp(4rem,8vw,7rem)}
+.more .lede{margin-top:1.25rem}
+.cases{margin-top:2.5rem;border-bottom:1px solid var(--grid)}
+details{border-top:1px solid var(--grid)}
+summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 1.5rem;gap:.35rem 2rem;align-items:center;padding-block:1.5rem;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary span{color:var(--soft)}
+summary:hover h3{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px}
+summary::after{content:"";width:.7rem;height:.7rem;border-right:2.5px solid;border-bottom:2.5px solid;transform:translateY(-.15rem) rotate(45deg);justify-self:center;transition:transform .2s}
+details[open] summary::after{transform:translateY(.15rem) rotate(225deg)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;padding-bottom:2.75rem}
+.case dt{font-weight:700}
+.case dd{margin-bottom:1rem;color:var(--soft);max-width:34em}
+.case dd:last-child{margin-bottom:0}
+.flow{align-self:start;background:var(--paper);border-radius:14px;padding:1.5rem}
+.flow p{font-weight:700;margin-bottom:.9rem}
+.flow li{position:relative;padding:0 0 1.15rem 1.9rem;line-height:1.4}
+.flow li::before{content:"";position:absolute;left:0;top:.28em;width:.85rem;height:.85rem;border-radius:50%;background:var(--paper);border:3px solid var(--ink);z-index:1}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:calc(.425rem - 1px);top:.6em;height:100%;width:2px;background:var(--ink)}
+.flow li:last-child{padding-bottom:0}
+.flow li:last-child::before{background:var(--ink)}
+
+/* process */
+.steps{counter-reset:s;margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-size:3.5rem;font-weight:750;font-stretch:122%;line-height:1;margin-bottom:1rem}
+.steps p{margin-top:.5rem;color:var(--soft)}
+
+/* about */
+.about{padding-top:0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,6rem)}
+.about .bio p+p{margin-top:1rem}
+.about .bio h2{margin-bottom:1.5rem}
+.tools{display:grid;gap:1.25rem;align-content:start}
+.tools dt{font-weight:700}
+.tools dd{color:var(--soft)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .lede{color:#C9DED2;margin-top:1.25rem}
+.contact :focus-visible{outline-color:var(--mint)}
+.direct{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem 2.5rem;font-size:1.15rem}
+.direct a{font-weight:600}
+footer{background:var(--ink);color:#C9DED2;padding-block:1.5rem 2rem;font-size:.95rem}
+
+@media(max-width:820px){
+  .top nav a:not([href="#contact"]){display:none}
+  .service,.case,.about .wrap,.steps{grid-template-columns:minmax(0,1fr)}
+  .saving{grid-template-columns:1fr;gap:.35rem}
+  .bar i{height:2rem}
+  .console{grid-template-columns:1fr}
+  summary{grid-template-columns:minmax(0,1fr) 1.5rem}
+  summary span{grid-row:2}
+  summary::after{grid-column:2;grid-row:1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#main">Ajith Kumar</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <h1>I make infrastructure boring.</h1>
+      <p class="lede">I'm a freelance AWS and DevOps engineer for startups and small software teams. I lower cloud bills, make releases safe, set up monitoring that catches problems first, and build web apps from the first commit to production.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See my work</a>
+      </div>
+    </div>
+    <div class="recorder">
+      <canvas id="trace" role="img" aria-label="Simulated error-rate chart. It starts erratic, then settles into a flat line."></canvas>
+    </div>
+    <div class="wrap console">
+      <button class="btn alarm" id="break" type="button">Ship a bad deploy</button>
+      <p id="log" role="status">This is a simulated error rate. Break it and see what a good setup does next.</p>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What's hurting right now?</h2>
+      <div class="services">
+        <article class="service">
+          <p class="pain" style="margin:0;color:inherit">The AWS bill keeps growing and nobody can say why.</p>
+          <div>
+            <h3>AWS cost and infrastructure</h3>
+            <p>I trace spend to the service and team behind it, remove what you don't need, and put the rest under version control.</p>
+            <ul><li>Cost review with savings ranked by effort</li><li>Terraform or CloudFormation for your infrastructure</li><li>Least-privilege access and encryption</li></ul>
+          </div>
+        </article>
+        <article class="service">
+          <p class="pain" style="margin:0;color:inherit">Everyone holds their breath on release day.</p>
+          <div>
+            <h3>CI/CD and containers</h3>
+            <p>Every change gets built, tested and checked after it goes live, so releasing becomes routine.</p>
+            <ul><li>Pipelines in GitHub Actions or Azure DevOps</li><li>Docker, ECS and Kubernetes deployments</li><li>Smoke tests, health checks and rollback</li></ul>
+          </div>
+        </article>
+        <article class="service">
+          <p class="pain" style="margin:0;color:inherit">Customers find the outage before you do.</p>
+          <div>
+            <h3>Monitoring and observability</h3>
+            <p>You get alerts worth waking up for, and enough detail to find the cause quickly.</p>
+            <ul><li>Datadog or CloudWatch setup and cleanup</li><li>Logs, traces and real user monitoring</li><li>Alert routing and phone escalation</li></ul>
+          </div>
+        </article>
+        <article class="service">
+          <p class="pain" style="margin:0;color:inherit">You need the product built, not only hosted.</p>
+          <div>
+            <h3>Web development, end to end</h3>
+            <p>One person for the interface, the API, the database, the hosting and the pipeline that ships it all.</p>
+            <ul><li>Websites, internal tools and dashboards</li><li>APIs in Python, Node.js, TypeScript or .NET</li><li>Hosting, deployment and monitoring included</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="wrap">
+      <h2>About $171K a year saved across three projects</h2>
+      <p class="lede">These savings come from my full-time roles, on production systems handling sensitive health and personal data.</p>
+      <div class="savings">
+        <div class="saving"><span>Duplicate logs removed</span><div class="bar"><i style="--v:1"></i>$120K</div></div>
+        <div class="saving"><span>Legacy platform retired</span><div class="bar"><i style="--v:.3"></i>$36K</div></div>
+        <div class="saving"><span>Build servers made on-demand</span><div class="bar"><i style="--v:.125"></i>$15K</div></div>
+      </div>
+      <p class="note">Approximate yearly savings.</p>
+
+      <div class="more">
+        <h2>A few of my projects</h2>
+        <p class="lede">One freelance project, then six from my full-time roles with company names left out. I'm ready to take on more challenges.</p>
+      </div>
+      <div class="cases">
+        <details open>
+          <summary><h3>RoofAngle: complete AWS infrastructure</h3><span>Freelance project, architected from the ground up</span></summary>
+          <div class="case">
+            <dl>
+              <dt>What was needed</dt><dd>A complete AWS setup to run RoofAngle's applications, and an automated way to release them.</dd>
+              <dt>What I did</dt><dd>Architected the full infrastructure, created it with Terraform, built the CI/CD pipelines in GitHub Actions, and deployed the applications on ECS Fargate.</dd>
+              <dt>Result</dt><dd>The applications run in containers with no servers to manage. The infrastructure is defined in code, and releases go through a pipeline.</dd>
+            </dl>
+            <div class="flow"><p>How it fits together</p><ol><li>Terraform creates the AWS infrastructure</li><li>Code is pushed to GitHub</li><li>GitHub Actions builds and deploys it</li><li>ECS Fargate runs the applications</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Paying twice for the same logs</h3><span>$10K+ a month saved, 30% lower log latency</span></summary>
+          <div class="case">
+            <dl>
+              <dt>Problem</dt><dd>Logs were being stored in both CloudWatch and Datadog, and the bill reflected it.</dd>
+              <dt>What I did</dt><dd>Led the proof of concept and performance testing for the Datadog Lambda extension, rolled it out to 300+ functions, and designed monthly archiving to S3.</dd>
+              <dt>Result</dt><dd>Duplicate logs gone, terabytes moved to cheaper storage each month, and retention rules that hold up long term.</dd>
+            </dl>
+            <div class="flow"><p>After the change</p><ol><li>300+ Lambda functions</li><li>Datadog extension sends logs directly</li><li>Datadog for search and alerts</li><li>S3 for long-term archives</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Moving 50+ pipelines to a new platform</h3><span>$15K a year saved, every release checked</span></summary>
+          <div class="case">
+            <dl>
+              <dt>Problem</dt><dd>Always-on build servers cost money while idle, and releases could reach production without validation.</dd>
+              <dt>What I did</dt><dd>Moved 50+ pipelines from GoCD to Azure DevOps, with build agents that start on demand and automated checks after each deployment.</dd>
+              <dt>Result</dt><dd>Faster builds, lower running costs, and no more unvalidated production releases.</dd>
+            </dl>
+            <div class="flow"><p>Every release</p><ol><li>Code is merged</li><li>A build agent starts on demand</li><li>Build, tests and deployment</li><li>Smoke tests and health checks</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>A web portal that explains the AWS bill</h3><span>10+ hours of manual reporting saved a week</span></summary>
+          <div class="case">
+            <dl>
+              <dt>Problem</dt><dd>Cost reports were put together by hand, and AWS didn't offer the resource-level view the teams needed.</dd>
+              <dt>What I did</dt><dd>Designed and built the whole portal in Python and Django. It turns hundreds of gigabytes of billing data into daily, weekly and monthly reports, and lets engineers query production databases.</dd>
+              <dt>Result</dt><dd>Teams can trace a cost spike to a team, service or single resource themselves.</dd>
+            </dl>
+            <div class="flow"><p>How it works</p><ol><li>Raw AWS billing data</li><li>Processing by team, service and resource</li><li>Django portal with single sign-on</li><li>Self-service reports</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Handling 500+ sensitive files a day</h3><span>Full audit trail where there was no monitoring</span></summary>
+          <div class="case">
+            <dl>
+              <dt>Problem</dt><dd>Vendor files with health and personal data arrived every day through a pipeline with no monitoring.</dd>
+              <dt>What I did</dt><dd>Architected an event-driven system on AWS, then added logging, alerts and monitoring from the ground up.</dd>
+              <dt>Result</dt><dd>Reliable daily processing, with every file traceable for audits.</dd>
+            </dl>
+            <div class="flow"><p>Path of a file</p><ol><li>Vendor uploads over SFTP</li><li>File lands in S3</li><li>EventBridge and SQS queue the work</li><li>ECS Fargate processes it</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Moving 20+ services to Kubernetes</h3><span>40% less deployment downtime</span></summary>
+          <div class="case">
+            <dl>
+              <dt>Problem</dt><dd>Older services each deployed their own way, and deployments caused downtime.</dd>
+              <dt>What I did</dt><dd>Moved 20+ services into Docker and Amazon EKS with shared Helm charts, rolling updates and autoscaling.</dd>
+              <dt>Result</dt><dd>One repeatable way to deploy, and cluster upgrades with no service disruption.</dd>
+            </dl>
+            <div class="flow"><p>Every deployment</p><ol><li>Docker image is built</li><li>Helm applies the shared setup</li><li>Kubernetes replaces copies gradually</li><li>Autoscaling follows demand</li></ol></div>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Moving 50,000+ tickets from Jira to Azure DevOps</h3><span>104 projects moved with no sprint disruption</span></summary>
+          <div class="case">
+            <dl>
+              <dt>What was needed</dt><dd>Move 104 Jira projects to Azure DevOps without losing history or interrupting teams mid-sprint.</dd>
+              <dt>What I did</dt><dd>Built custom Python tools on the Jira and Azure DevOps APIs to move, convert and backfill the data, then checked the cutover with engineering leads.</dd>
+              <dt>Result</dt><dd>50,000+ tickets moved with their workflows, custom fields and full history intact.</dd>
+            </dl>
+            <div class="flow"><p>Path of a ticket</p><ol><li>Exported through the Jira API</li><li>Python converts fields and workflows</li><li>Created through the Azure DevOps API</li><li>History backfilled and checked</li></ol></div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>Start small, then decide</h2>
+      <ol class="steps">
+        <li><h3>Review</h3><p>We talk through the problem and I look at your current setup. You get a written list of what to fix, in order of impact.</p></li>
+        <li><h3>Build</h3><p>We agree on a fixed scope before work starts. Everything goes into your own accounts and repositories, as code you can read.</p></li>
+        <li><h3>Hand over</h3><p>You get documentation and a walkthrough, so your team can run it without me. Ongoing support is available if you want it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="bio">
+        <h2>The person on call</h2>
+        <p>I'm Ajith, a DevOps and site reliability engineer in Bengaluru, India, working remotely. I've spent more than five years in software, most of it running AWS systems where downtime and data leaks aren't an option.</p>
+        <p>I'm a first escalation point for incidents across 20+ production services. That shapes how I build: I set things up the way I'd want to find them at 3 a.m.</p>
+      </div>
+      <dl class="tools">
+        <div><dt>Cloud</dt><dd>AWS: EKS, ECS Fargate, Lambda, API Gateway, S3, RDS, DynamoDB, EventBridge, SQS, VPC</dd></div>
+        <div><dt>Delivery</dt><dd>Terraform, CloudFormation, Docker, Kubernetes, Helm, GitHub Actions, Azure DevOps, Jenkins</dd></div>
+        <div><dt>Monitoring</dt><dd>Datadog, real user monitoring, CloudWatch, AppDynamics</dd></div>
+        <div><dt>Development</dt><dd>Python, Django, TypeScript, Node.js, .NET, Bash</dd></div>
+        <div><dt>Security</dt><dd>IAM, KMS, Okta, secrets management, SonarQube</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Ready for the next challenge</h2>
+      <p class="lede">If you have an AWS, DevOps, monitoring or web project in mind, get in touch.</p>
+      <ul class="direct">
+        <li><a href="mailto:eajithkumar10@gmail.com">eajithkumar10@gmail.com</a></li>
+        <li><a href="tel:+917093779170">+91 70937 79170</a></li>
+        <li><a href="https://www.linkedin.com/in/ajith-kumar-8784b81a4" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/ajithkumar-devops" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Ajith Kumar, Bengaluru</div></footer>
+
+<script>
+(() => {
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Hero chart: values run from 0 (healthy) to 1 (everything is failing).
+  const canvas = document.getElementById('trace'), ctx = canvas.getContext('2d');
+  const button = document.getElementById('break'), log = document.getElementById('log');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N = 360, RATE = N / 9, INK = '#0F332B', ALARM = '#C5301C';
+  const calm = () => .05 + Math.random() * .012;
+  const ease = t => t * t * (3 - 2 * t);
+  const clamp = t => Math.max(0, Math.min(1, t));
+
+  let data = Array.from({length: N}, (_, i) => {
+    const chaos = 1 - ease(clamp((i / N - .3) / .22));
+    const wave = .36 + .2 * Math.sin(i * .31) + .16 * Math.sin(i * .83) + (Math.random() - .5) * .32;
+    return calm() + chaos * Math.max(0, wave);
+  });
+  let marks = [], shown = still ? N : 0;
+
+  const STORY = [
+    [.4, 'Deploy', 'A bad version goes live.'],
+    [2, 'Alert', 'Errors pass the limit. The on-call engineer gets a phone alert.'],
+    [3.6, 'Rollback', 'Health checks fail, so the pipeline restores the last good version.'],
+    [6.2, '', 'Back to boring. The whole incident is on the chart for the review.']
+  ];
+  const END = 7;
+  const incident = t => {
+    const level = ease(clamp((t - .7) / 1.5)) * (1 - ease(clamp((t - 3.8) / 1.7)));
+    return calm() + level * (.68 + (Math.random() - .5) * .22);
+  };
+
+  function draw() {
+    const w = canvas.clientWidth, h = canvas.clientHeight, r = devicePixelRatio || 1;
+    if (canvas.width !== Math.round(w * r) || canvas.height !== Math.round(h * r)) {
+      canvas.width = Math.round(w * r); canvas.height = Math.round(h * r);
+    }
+    ctx.setTransform(r, 0, 0, r, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const x = i => i / (N - 1) * w, y = v => h - 18 - v * (h - 62);
+    ctx.font = '600 14px Archivo, system-ui, sans-serif';
+    for (const m of marks) {
+      if (m.i < 0) continue;
+      ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(x(m.i), 30); ctx.lineTo(x(m.i), h); ctx.stroke();
+      ctx.fillText(m.label, Math.min(x(m.i), w - 62), 21);
+    }
+    ctx.lineWidth = 3; ctx.lineJoin = ctx.lineCap = 'round';
+    const end = Math.min(N, Math.floor(shown));
+    for (let i = 1; i < end; i++) {
+      ctx.strokeStyle = Math.max(data[i], data[i - 1]) > .3 ? ALARM : INK;
+      ctx.beginPath(); ctx.moveTo(x(i - 1), y(data[i - 1])); ctx.lineTo(x(i), y(data[i])); ctx.stroke();
+    }
+  }
+
+  function push(t) {
+    data.push(incident(t)); data.shift();
+    marks.forEach(m => m.i--);
+  }
+
+  function intro(start) {
+    const step = now => {
+      shown = N * clamp((now - start) / 2200);
+      draw();
+      if (shown < N && !button.disabled) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  button.addEventListener('click', () => {
+    button.disabled = true; shown = N;
+    let done = 0, next = 0;
+    const total = Math.round(END * RATE);
+    const advance = to => {
+      while (done < to) {
+        const t = done / RATE;
+        if (next < STORY.length && t >= STORY[next][0]) {
+          if (STORY[next][1]) marks.push({i: N - 1, label: STORY[next][1]});
+          log.textContent = STORY[next][2]; next++;
+        }
+        push(t); done++;
+      }
+      marks = marks.filter(m => m.i >= 0);
+      draw();
+    };
+    const finish = () => { button.disabled = false; button.textContent = 'Ship another bad deploy'; };
+    if (still) {
+      advance(total);
+      log.textContent = 'A bad version went live, an alert fired, and the pipeline rolled it back. The chart shows the whole incident.';
+      return finish();
+    }
+    const start = performance.now();
+    const step = now => {
+      advance(Math.min(total, Math.floor((now - start) / 1000 * RATE)));
+      done < total ? requestAnimationFrame(step) : finish();
+    };
+    requestAnimationFrame(step);
+  });
+
+  addEventListener('resize', draw);
+  if (document.fonts) document.fonts.ready.then(draw);
+  still ? draw() : intro(performance.now());
+})();
+</script>
+</body>
+</html>
